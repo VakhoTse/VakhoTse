@@ -32,6 +32,12 @@
 - [Foodie Ecommerce](https://github.com/VakhoTse/foodie-ecommerce)
 - [First C# Project](https://github.com/VakhoTse/First_CSharp_Project)
 
+## Open Source Contributions
+
+- Contributing to [Salons Front](https://github.com/khulelidzeliza/Salons_Front)
+- Contributing to [Dev Company Front](https://github.com/khulelidzeliza/dev-company-front)
+
+
 ## Currently Learning
 
 - ASP.NET and Entity Framework
